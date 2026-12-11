@@ -165,8 +165,8 @@ class OrganizationSubscriptionSite extends React.Component<IProps, IState> {
                                 message={
                                     <>
                                         You are currently on the trial period. Select a plan that fits your needs to
-                                        continue using the premium features after your trial ends. If you have any questions contact us by
-                                        sending us an email to{" "}
+                                        continue using the premium features after your trial ends. If you have any
+                                        questions contact us by sending us an email to{" "}
                                         <a href="mailto:support@texterify.com" target="_blank">
                                             support@texterify.com
                                         </a>
