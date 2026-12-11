@@ -19,30 +19,30 @@ export function ImportSidebar(props: { projectId: string }) {
                                     title: "Upload"
                                 }
                             ]
-                        },
-                        {
-                            subMenuTitle: "WordPress",
-                            subMenuPath: Routes.DASHBOARD.PROJECT_INTEGRATIONS_WORDPRESS_RESOLVER({
-                                projectId: props.projectId
-                            }),
-                            subMenuDataId: "wordpress",
-                            paths: [
-                                {
-                                    path: Routes.DASHBOARD.PROJECT_INTEGRATIONS_WORDPRESS_SYNC_RESOLVER({
-                                        projectId: props.projectId
-                                    }),
-                                    title: "Synchronize",
-                                    dataId: "synchronize"
-                                },
-                                {
-                                    path: Routes.DASHBOARD.PROJECT_INTEGRATIONS_WORDPRESS_SETTINGS_RESOLVER({
-                                        projectId: props.projectId
-                                    }),
-                                    title: "Settings",
-                                    dataId: "settings"
-                                }
-                            ]
                         }
+                        // {
+                        //     subMenuTitle: "WordPress",
+                        //     subMenuPath: Routes.DASHBOARD.PROJECT_INTEGRATIONS_WORDPRESS_RESOLVER({
+                        //         projectId: props.projectId
+                        //     }),
+                        //     subMenuDataId: "wordpress",
+                        //     paths: [
+                        //         {
+                        //             path: Routes.DASHBOARD.PROJECT_INTEGRATIONS_WORDPRESS_SYNC_RESOLVER({
+                        //                 projectId: props.projectId
+                        //             }),
+                        //             title: "Synchronize",
+                        //             dataId: "synchronize"
+                        //         },
+                        //         {
+                        //             path: Routes.DASHBOARD.PROJECT_INTEGRATIONS_WORDPRESS_SETTINGS_RESOLVER({
+                        //                 projectId: props.projectId
+                        //             }),
+                        //             title: "Settings",
+                        //             dataId: "settings"
+                        //         }
+                        //     ]
+                        // }
                         // {
                         //     paths: [
                         //         {

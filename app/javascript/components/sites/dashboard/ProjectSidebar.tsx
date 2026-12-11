@@ -157,13 +157,13 @@ class ProjectSidebar extends React.Component<IProps> {
                 path: Routes.DASHBOARD.PROJECT_IMPORT.replace(":projectId", this.props.match.params.projectId),
                 paths: [
                     Routes.DASHBOARD.PROJECT_IMPORT.replace(":projectId", this.props.match.params.projectId),
-                    Routes.DASHBOARD.PROJECT_IMPORT_FILE.replace(":projectId", this.props.match.params.projectId),
-                    Routes.DASHBOARD.PROJECT_INTEGRATIONS_WORDPRESS_SETTINGS_RESOLVER({
-                        projectId: this.props.match.params.projectId
-                    }),
-                    Routes.DASHBOARD.PROJECT_INTEGRATIONS_WORDPRESS_SYNC_RESOLVER({
-                        projectId: this.props.match.params.projectId
-                    })
+                    Routes.DASHBOARD.PROJECT_IMPORT_FILE.replace(":projectId", this.props.match.params.projectId)
+                    // Routes.DASHBOARD.PROJECT_INTEGRATIONS_WORDPRESS_SETTINGS_RESOLVER({
+                    //     projectId: this.props.match.params.projectId
+                    // }),
+                    // Routes.DASHBOARD.PROJECT_INTEGRATIONS_WORDPRESS_SYNC_RESOLVER({
+                    //     projectId: this.props.match.params.projectId
+                    // })
                 ],
                 pathsStartsWith: [
                     Routes.DASHBOARD.PROJECT_IMPORTS_RESOLVER({ projectId: this.props.match.params.projectId })

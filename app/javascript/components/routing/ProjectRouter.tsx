@@ -3,7 +3,6 @@ import * as React from "react";
 import { Redirect, RouteComponentProps, Switch } from "react-router-dom";
 import { OrganizationsAPI } from "../api/v1/OrganizationsAPI";
 import { ProjectsAPI } from "../api/v1/ProjectsAPI";
-import { ImportsAssignSite } from "../sites/dashboard/ImportsAssignSite";
 import { ImportsDetailsSite } from "../sites/dashboard/ImportsDetailsSite";
 import { ImportsSite } from "../sites/dashboard/ImportsSite";
 import { KeysSite } from "../sites/dashboard/KeysSite";
@@ -16,8 +15,6 @@ import { ProjectExportFlavorsSite } from "../sites/dashboard/ProjectExportFlavor
 import { ProjectExportHierarchySite } from "../sites/dashboard/ProjectExportHierarchySite";
 import { ProjectForbiddenWordsListsSite } from "../sites/dashboard/ProjectForbiddenWordsListsSite";
 import { ProjectIntegrationsSite } from "../sites/dashboard/ProjectIntegrationsSite";
-import { ProjectIntegrationsWordpressSettingsSite } from "../sites/dashboard/ProjectIntegrationsWordpressSettingsSite";
-import { ProjectIntegrationsWordpressSyncSite } from "../sites/dashboard/ProjectIntegrationsWordpressSyncSite";
 import { ProjectIssuesActiveSite } from "../sites/dashboard/ProjectIssuesActiveSite";
 import { ProjectIssuesIgnoredSite } from "../sites/dashboard/ProjectIssuesIgnoredSite";
 import { ProjectMachineTranslationSettingsSite } from "../sites/dashboard/ProjectMachineTranslationSettingsSite";
@@ -202,6 +199,7 @@ class ProjectRouter extends React.Component<IProps, IState> {
                         path={Routes.DASHBOARD.PROJECT_INTEGRATIONS}
                         component={ProjectIntegrationsSite}
                     />
+                    {/*
                     <PrivateRoute
                         exact
                         path={Routes.DASHBOARD.PROJECT_INTEGRATIONS_WORDPRESS}
@@ -225,6 +223,7 @@ class ProjectRouter extends React.Component<IProps, IState> {
                         path={Routes.DASHBOARD.PROJECT_INTEGRATIONS_WORDPRESS_SETTINGS}
                         component={ProjectIntegrationsWordpressSettingsSite}
                     />
+                    */}
                     <PrivateRoute
                         exact
                         path={Routes.DASHBOARD.PROJECT_POST_PROCESSING}

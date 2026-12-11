@@ -59,23 +59,23 @@ export function ExportSidebar(props: { projectId: string }) {
                             ]
                         }
                     ]
-                },
-                {
-                    menuTitle: "Integrations",
-                    items: [
-                        {
-                            paths: [
-                                {
-                                    path: Routes.DASHBOARD.PROJECT_INTEGRATIONS_WORDPRESS_RESOLVER({
-                                        projectId: props.projectId
-                                    }),
-                                    title: "WordPress",
-                                    dataId: "wordpress"
-                                }
-                            ]
-                        }
-                    ]
                 }
+                // {
+                //     menuTitle: "Integrations",
+                //     items: [
+                //         {
+                //             paths: [
+                //                 {
+                //                     path: Routes.DASHBOARD.PROJECT_INTEGRATIONS_WORDPRESS_RESOLVER({
+                //                         projectId: props.projectId
+                //                     }),
+                //                     title: "WordPress",
+                //                     dataId: "wordpress"
+                //                 }
+                //             ]
+                //         }
+                //     ]
+                // }
             ]}
         />
     );
