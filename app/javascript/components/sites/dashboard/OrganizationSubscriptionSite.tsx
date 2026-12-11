@@ -164,9 +164,8 @@ class OrganizationSubscriptionSite extends React.Component<IProps, IState> {
                                 showIcon
                                 message={
                                     <>
-                                        Your are currently on the trial period. You can experience all features during
-                                        the trial for free. Select a plan that fits your needs to continue using the
-                                        premium features after your trial end. If you have any questions contact us by
+                                        You are currently on the trial period. Select a plan that fits your needs to
+                                        continue using the premium features after your trial ends. If you have any questions contact us by
                                         sending us an email to{" "}
                                         <a href="mailto:support@texterify.com" target="_blank">
                                             support@texterify.com

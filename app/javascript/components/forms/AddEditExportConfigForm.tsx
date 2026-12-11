@@ -85,7 +85,7 @@ export function AddEditExportConfigForm(props: IAddEditExportConfigFormProps) {
                 name: values.name,
                 splitOn: values.splitOn,
                 skipEmptyPluralTranslations: values.skipEmptyPluralTranslations,
-                exportTimestamp: values.exportTimestamp
+                exportTimestamp: !!values.exportTimestamp
             });
         } else {
             response = await ExportConfigsAPI.createExportConfig({
@@ -99,7 +99,7 @@ export function AddEditExportConfigForm(props: IAddEditExportConfigFormProps) {
                 name: values.name,
                 splitOn: values.splitOn,
                 skipEmptyPluralTranslations: values.skipEmptyPluralTranslations,
-                exportTimestamp: values.exportTimestamp
+                exportTimestamp: !!values.exportTimestamp
             });
         }
 
@@ -271,20 +271,22 @@ export function AddEditExportConfigForm(props: IAddEditExportConfigFormProps) {
                 onFinish={handleSubmit}
                 id={props.formId}
                 initialValues={
-                    props.exportConfigToEdit &&
-                    ({
-                        name: props.exportConfigToEdit.attributes.name,
-                        splitOn: props.exportConfigToEdit.attributes.split_on,
-                        flavorId: props.exportConfigToEdit.attributes.flavor_id,
-                        filePath: props.exportConfigToEdit.attributes.file_path,
-                        filePathStringsdict: props.exportConfigToEdit.attributes.file_path_stringsdict,
-                        defaultLanguageFilePath: props.exportConfigToEdit.attributes.default_language_file_path,
-                        defaultLanguageFilePathStringsdict:
-                            props.exportConfigToEdit.attributes.default_language_file_path_stringsdict,
-                        skipEmptyPluralTranslations: props.exportConfigToEdit.attributes.skip_empty_plural_translations,
-                        exportTimestamp: props.exportConfigToEdit.attributes.export_timestamp,
-                        fileFormatId: props.exportConfigToEdit.attributes.file_format_id
-                    } as IFormValues)
+                    props.exportConfigToEdit
+                        ? ({
+                              name: props.exportConfigToEdit.attributes.name,
+                              splitOn: props.exportConfigToEdit.attributes.split_on,
+                              flavorId: props.exportConfigToEdit.attributes.flavor_id,
+                              filePath: props.exportConfigToEdit.attributes.file_path,
+                              filePathStringsdict: props.exportConfigToEdit.attributes.file_path_stringsdict,
+                              defaultLanguageFilePath: props.exportConfigToEdit.attributes.default_language_file_path,
+                              defaultLanguageFilePathStringsdict:
+                                  props.exportConfigToEdit.attributes.default_language_file_path_stringsdict,
+                              skipEmptyPluralTranslations:
+                                  props.exportConfigToEdit.attributes.skip_empty_plural_translations,
+                              exportTimestamp: props.exportConfigToEdit.attributes.export_timestamp,
+                              fileFormatId: props.exportConfigToEdit.attributes.file_format_id
+                          } as IFormValues)
+                        : { exportTimestamp: false }
                 }
                 onValuesChange={(changedValues: IFormValues) => {
                     if (changedValues.fileFormatId) {
